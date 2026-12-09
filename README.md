@@ -1,5 +1,10 @@
 # Online Quiz Application
 
+## Live site and project report
+
+- [Open the live Vercel website](https://online-quiz-application-omega.vercel.app/)
+- [Download the Word project report](./docs/Project-Documentation.docx?raw=true)
+
 Developed by Mr E HEMANATHAN
 
 Take timed or untimed quizzes, review missed answers, or draft custom practice questions locally from notes and text-based PDFs.
