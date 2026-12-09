@@ -3,7 +3,7 @@
 ## Live site and project report
 
 - [Open the live Vercel website](https://online-quiz-application-omega.vercel.app/)
-- [Download the Word project report](./docs/Project-Documentation.docx?raw=true)
+- [Download the Word project report](./docs/Online%20Quiz%20Application.docx?raw=true)
 
 Developed by Mr E HEMANATHAN
 
