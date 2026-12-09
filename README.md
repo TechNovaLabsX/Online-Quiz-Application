@@ -1,5 +1,7 @@
 # Online Quiz Application
 
+Developed by Mr E HEMANATHAN
+
 Take timed or untimed quizzes, review missed answers, or draft custom practice questions locally from notes and text-based PDFs.
 
 [Open the GitHub Pages preview](https://technovalabsx.github.io/Online-Quiz-Application/)
